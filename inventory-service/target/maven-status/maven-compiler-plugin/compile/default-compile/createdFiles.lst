@@ -1,0 +1,5 @@
+com\ecommerce\inventoryservice\listener\OrderPlacedEventListener.class
+com\ecommerce\inventoryservice\repository\InventoryRepository.class
+com\ecommerce\orderservice\event\OrderPlacedEvent.class
+com\ecommerce\inventoryservice\entity\Inventory.class
+com\ecommerce\inventoryservice\InventoryServiceApplication.class
